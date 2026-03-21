@@ -1,28 +1,19 @@
 {
   "files": {
-    "main.css": "/softwarePortfolio/static/css/main.66ff7b95.chunk.css",
-    "main.js": "/softwarePortfolio/static/js/main.06e3a8bc.chunk.js",
-    "main.js.map": "/softwarePortfolio/static/js/main.06e3a8bc.chunk.js.map",
-    "runtime-main.js": "/softwarePortfolio/static/js/runtime-main.85ddf58a.js",
-    "runtime-main.js.map": "/softwarePortfolio/static/js/runtime-main.85ddf58a.js.map",
-    "static/js/2.7c9d3c93.chunk.js": "/softwarePortfolio/static/js/2.7c9d3c93.chunk.js",
-    "static/js/2.7c9d3c93.chunk.js.map": "/softwarePortfolio/static/js/2.7c9d3c93.chunk.js.map",
+    "main.css": "/softwarePortfolio/static/css/main.93075288.css",
+    "main.js": "/softwarePortfolio/static/js/main.3f6f9063.js",
+    "static/media/java_desktop.png": "/softwarePortfolio/static/media/java_desktop.b680d5ce472fc57629ce.png",
+    "static/media/maze.gif": "/softwarePortfolio/static/media/maze.f9448fb3a9716677fed1.gif",
+    "static/media/blowfish.png": "/softwarePortfolio/static/media/blowfish.4b35e9efb007edecd218.png",
+    "static/media/js_uno.png": "/softwarePortfolio/static/media/js_uno.aae94c073b96a51e234e.png",
+    "static/media/scratch_circles.png": "/softwarePortfolio/static/media/scratch_circles.182a49b242e7ca4aac38.png",
+    "static/media/php_output.png": "/softwarePortfolio/static/media/php_output.a5d9d4b0b469f4689c8f.png",
     "index.html": "/softwarePortfolio/index.html",
-    "precache-manifest.9aa178a887ec4b5556415ec8125249b8.js": "/softwarePortfolio/precache-manifest.9aa178a887ec4b5556415ec8125249b8.js",
-    "service-worker.js": "/softwarePortfolio/service-worker.js",
-    "static/css/main.66ff7b95.chunk.css.map": "/softwarePortfolio/static/css/main.66ff7b95.chunk.css.map",
-    "static/js/2.7c9d3c93.chunk.js.LICENSE.txt": "/softwarePortfolio/static/js/2.7c9d3c93.chunk.js.LICENSE.txt",
-    "static/media/blowfish.png": "/softwarePortfolio/static/media/blowfish.9fcb1bf5.png",
-    "static/media/java_desktop.png": "/softwarePortfolio/static/media/java_desktop.cb2b5980.png",
-    "static/media/js_uno.png": "/softwarePortfolio/static/media/js_uno.b23704fc.png",
-    "static/media/maze.gif": "/softwarePortfolio/static/media/maze.5362443e.gif",
-    "static/media/php_output.png": "/softwarePortfolio/static/media/php_output.db29f956.png",
-    "static/media/scratch_circles.png": "/softwarePortfolio/static/media/scratch_circles.87014c83.png"
+    "main.93075288.css.map": "/softwarePortfolio/static/css/main.93075288.css.map",
+    "main.3f6f9063.js.map": "/softwarePortfolio/static/js/main.3f6f9063.js.map"
   },
   "entrypoints": [
-    "static/js/runtime-main.85ddf58a.js",
-    "static/js/2.7c9d3c93.chunk.js",
-    "static/css/main.66ff7b95.chunk.css",
-    "static/js/main.06e3a8bc.chunk.js"
+    "static/css/main.93075288.css",
+    "static/js/main.3f6f9063.js"
   ]
 }
